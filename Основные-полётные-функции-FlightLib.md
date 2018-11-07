@@ -25,7 +25,7 @@ ___to be continued___
 
 ### `circle`
 
-### `flip'
+### `flip`
 
 ## Безопасность
 
